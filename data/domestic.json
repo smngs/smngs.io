@@ -7,6 +7,36 @@
         "me": true
       },
       {
+        "name": "山本 日向花",
+        "name_en": "Hinaka Yamamoto",
+        "me": false
+      },
+      {
+        "name": "萬代 雅希",
+        "name_en": "Masaki Bandai",
+        "me": false
+      }
+    ],
+    "title": "セマンティックラベルによるモデルの異種性を考慮した BEV マップの協調認識に関する検討",
+    "title_en": "A Consideration on Heterogeneous Cooperative BEV Perception with Semantic Labels",
+    "book_name": "電子情報通信学会 総合大会",
+    "book_name_en": "The 2027 IEICE General Conference",
+    "presentation_format": null,
+    "place": "東京",
+    "place_en": "Tokyo, Japan",
+    "date": "2027-03",
+    "lang": "ja",
+    "note": "発表予定",
+    "note_en": "To appear"
+  },
+  {
+    "authors": [
+      {
+        "name": "峯岸 聖太",
+        "name_en": "Shota Minegishi",
+        "me": true
+      },
+      {
         "name": "萬代 雅希",
         "name_en": "Masaki Bandai",
         "me": false
